@@ -11,6 +11,7 @@
 /// ```
 library;
 
+export 'controls/button.dart';
 export 'controls/shared.dart';
 export 'fx/katakana.dart';
 export 'fx/katakana_data.dart';
