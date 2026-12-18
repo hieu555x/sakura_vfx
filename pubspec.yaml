@@ -1,7 +1,9 @@
 name: sakuga_vfx
 description: >-
-  A Flutter clone of the Sakuga VFX gallery — anime-reactive controls with
-  spring squash-and-stretch, drawn effects and 38 brushed katakana SFX words.
+  Anime-reactive Flutter controls with spring squash-and-stretch, a global
+  drawn-effects overlay (SakugaFX) and 38 brushed katakana SFX words.
+  Port of the Sakuga VFX gallery (finktheartist/sakuga-vfx). The runnable
+  gallery demo lives in example/.
 publish_to: 'none'
 version: 0.1.0+1
 

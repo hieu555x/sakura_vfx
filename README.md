@@ -23,6 +23,28 @@ components and rebuilt with Flutter's rendering stack.
   scripts, rendered with an SVG path parser (`lib/fx/katakana.dart`),
   including solid / hollow / dotted styles.
 
+## Use as a package
+
+The repo is a standard Flutter package; the gallery app lives in `example/`.
+
+```yaml
+dependencies:
+  sakuga_vfx:
+    path: ../sakura_vfx   # or a git dependency
+```
+
+```dart
+import 'package:sakuga_vfx/sakuga_vfx.dart';
+
+// Wrap your app once — every effect draws on one global overlay:
+return SakugaFXHost(child: MyApp());
+```
+
+Fonts (Nunito, Inter) are declared in the package's pubspec, so they bundle
+automatically with any app that depends on it. Run the demo from `example/`
+(`flutter run`; generate platform folders first with
+`flutter create --platforms=web,windows .` if they are missing).
+
 ## Evidence
 
 Reverse-engineering artifacts (raw gallery HTML, all 30 component

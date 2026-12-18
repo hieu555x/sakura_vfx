@@ -1,0 +1,34 @@
+/// Gallery demo widgets — thin wrappers over the package's real controls.
+library;
+
+export 'shared.dart';
+export 'button.dart';
+export 'checkbox.dart';
+export 'input.dart';
+export 'progress.dart';
+export 'radio.dart';
+export 'rating.dart';
+export 'slider.dart';
+export 'tabs.dart';
+export 'toast.dart';
+export 'toggle.dart';
+export 'tooltip.dart';
+export 'accordion.dart';
+export 'agent_status.dart';
+export 'command.dart';
+export 'composer.dart';
+export 'copy.dart';
+export 'dial.dart';
+export 'dialog.dart';
+export 'dropzone.dart';
+export 'hold_button.dart';
+export 'notify_stack.dart';
+export 'otp.dart';
+export 'popover.dart';
+export 'pull_refresh.dart';
+export 'segmented.dart';
+export 'select.dart';
+export 'sortable.dart';
+export 'star_rating.dart';
+export 'stepper.dart';
+export 'swipe_deck.dart';

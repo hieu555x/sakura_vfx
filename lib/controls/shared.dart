@@ -1,12 +1,8 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 import '../widgets/chrome.dart';
 
-typedef Said = ValueChanged<String>;
-
-/// Shared stage chrome for the demos: ink-bordered, hard-shadow control base.
+/// Shared stage chrome for the controls: ink-bordered, hard-shadow base.
 class SkControl extends StatelessWidget {
   const SkControl({
     super.key,
@@ -41,23 +37,6 @@ class SkControl extends StatelessWidget {
       ),
     );
   }
-}
-
-/// A five-point star shape.
-Path starPath(double r) {
-  final path = Path();
-  for (var i = 0; i < 10; i++) {
-    final a = -math.pi / 2 + i * math.pi / 5;
-    final rad = i.isEven ? r : r * 0.45;
-    final pt = Offset(math.cos(a) * rad, math.sin(a) * rad);
-    if (i == 0) {
-      path.moveTo(pt.dx, pt.dy);
-    } else {
-      path.lineTo(pt.dx, pt.dy);
-    }
-  }
-  path.close();
-  return path;
 }
 
 /// A stroked check mark.
