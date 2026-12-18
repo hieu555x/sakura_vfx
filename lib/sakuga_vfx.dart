@@ -13,6 +13,7 @@ library;
 
 export 'controls/button.dart';
 export 'controls/shared.dart';
+export 'controls/toggle.dart';
 export 'fx/katakana.dart';
 export 'fx/katakana_data.dart';
 export 'fx/sakuga_fx.dart';
